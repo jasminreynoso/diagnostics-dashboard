@@ -1,0 +1,12 @@
+pydantic>=2
+requests
+pytest
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+streamlit
+plotly
+cryptography
+scipy
